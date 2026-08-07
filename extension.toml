@@ -1,0 +1,8 @@
+id = "cilk-snippets"
+name = "Cilk Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Cilk."
+repository = "https://github.com/example/cilk-snippets"
+snippets = ['./snippets/cilk.json']
